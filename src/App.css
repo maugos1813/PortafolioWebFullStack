@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *))
+
+* {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+:root {
+  --bg: 255 255 255;
+  --fg: 23 23 23;
+  --muted: 115 115 115;
+  --border: 229 229 229;
+  --accent: 0 0 0;
+  --radius-lg: 1.25rem;
+  }
+  
+  
+  .dark {
+  --bg: 17 17 17;
+  --fg: 245 245 245;
+  --muted: 163 163 163;
+  --border: 38 38 38;
+  --accent: 255 255 255;
+  }
+  
+  
+  body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+  }
