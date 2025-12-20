@@ -10,7 +10,7 @@ export function About() {
 
         <FadeIn>
           <h2 className="text-3xl md:text-4xl font-semibold mb-6 text-neutral-900 dark:text-neutral-100 transition-colors">
-            Sobre mí
+            Sobre mí:
           </h2>
         </FadeIn>
 
