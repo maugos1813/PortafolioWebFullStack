@@ -14,7 +14,7 @@ export function Footer() {
       transition-colors
       gap-4
     ">
-      <span>© {new Date().getFullYear()} MauDev. All rights reserved.</span>
+      <span>© {new Date().getFullYear()} MauDev. All rights reserved 😄.</span>
       <div className="mt-4 md:mt-0">
         <DarkModeToggle /> 
       </div>
