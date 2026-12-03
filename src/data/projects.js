@@ -1,7 +1,7 @@
 import { asset } from "../lib/asset";
 
 // Proyectos en producción (casos de estudio) y proyectos personales.
-// Los textos van en { es, en }. Capturas: /public/proyectos/<slug>/, hechas con datos inventados.
+// Los textos van en { es, en }. Capturas: /public/capturas/<slug>/, hechas con datos inventados.
 // `images`: { src, kind: "desktop" | "mobile", caption }. La primera de escritorio es la portada de la tarjeta.
 // `metrics`: añade aquí números reales (usuarios, vehículos, servicios al mes...). Vacío = no se muestra.
 
@@ -55,10 +55,10 @@ export const caseStudies = [
     stack: ["TypeScript", "Node.js", "Fastify", "Drizzle ORM", "PostgreSQL", "TimescaleDB", "PostGIS", "WebSocket", "JWT", "Argon2", "Zod", "Swagger", "Docker", "React", "Tailwind CSS", "Google Maps", "Capacitor (iOS)"],
     metrics: [],
     images: [
-      { src: asset("/proyectos/onetrack/desk-inicio.jpg"), kind: "desktop", caption: { es: "Inicio: estado de la flota en tiempo real", en: "Home: real-time fleet status" } },
-      { src: asset("/proyectos/onetrack/mob-inicio.jpg"), kind: "mobile", caption: { es: "La misma vista en el móvil", en: "The same view on mobile" } },
-      { src: asset("/proyectos/onetrack/desk-dispositivo.jpg"), kind: "desktop", caption: { es: "Ficha del GPS FMB204: puesta en marcha verificada paso a paso", en: "FMB204 GPS page: step-by-step setup checks" } },
-      { src: asset("/proyectos/onetrack/desk-conduccion.jpg"), kind: "desktop", caption: { es: "Conducción: cada vehículo de la flota, por grupo", en: "Driving: every vehicle in the fleet, by group" } },
+      { src: asset("/capturas/onetrack/desk-inicio.jpg"), kind: "desktop", caption: { es: "Inicio: estado de la flota en tiempo real", en: "Home: real-time fleet status" } },
+      { src: asset("/capturas/onetrack/mob-inicio.jpg"), kind: "mobile", caption: { es: "La misma vista en el móvil", en: "The same view on mobile" } },
+      { src: asset("/capturas/onetrack/desk-dispositivo.jpg"), kind: "desktop", caption: { es: "Ficha del GPS FMB204: puesta en marcha verificada paso a paso", en: "FMB204 GPS page: step-by-step setup checks" } },
+      { src: asset("/capturas/onetrack/desk-conduccion.jpg"), kind: "desktop", caption: { es: "Conducción: cada vehículo de la flota, por grupo", en: "Driving: every vehicle in the fleet, by group" } },
     ],
   },
   {
@@ -110,9 +110,9 @@ export const caseStudies = [
     stack: ["React 19", "Vite", "Tailwind CSS", "Capacitor", "Google Maps", "Recharts", "Node.js", "Express", "Prisma", "PostgreSQL", "Firebase", "Cloudflare R2", "Resend", "Claude API", "Zod"],
     metrics: [],
     images: [
-      { src: asset("/proyectos/gestion-transporte/desk-registri.jpg"), kind: "desktop", caption: { es: "Registro de servicios del día, con zona, mercancía, estado y chofer", en: "Daily service log with zone, goods, status and driver" } },
-      { src: asset("/proyectos/gestion-transporte/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer (interfaz en italiano)", en: "Driver app (Italian interface)" } },
-      { src: asset("/proyectos/gestion-transporte/desk-veicoli.jpg"), kind: "desktop", caption: { es: "Flota: estado, mantenimiento y kilómetros del mes", en: "Fleet: status, maintenance and monthly mileage" } },
+      { src: asset("/capturas/gestion-transporte/desk-registri.jpg"), kind: "desktop", caption: { es: "Registro de servicios del día, con zona, mercancía, estado y chofer", en: "Daily service log with zone, goods, status and driver" } },
+      { src: asset("/capturas/gestion-transporte/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer (interfaz en italiano)", en: "Driver app (Italian interface)" } },
+      { src: asset("/capturas/gestion-transporte/desk-veicoli.jpg"), kind: "desktop", caption: { es: "Flota: estado, mantenimiento y kilómetros del mes", en: "Fleet: status, maintenance and monthly mileage" } },
     ],
   },
   {
@@ -169,10 +169,10 @@ export const caseStudies = [
     stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Zod", "JWT", "OpenAPI", "Capacitor", "iOS", "Android", "Telegram Bot API", "Render"],
     metrics: [],
     images: [
-      { src: asset("/proyectos/one-driver-express/desk-vehiculos.jpg"), kind: "desktop", caption: { es: "Panel de oficina: flota y alertas", en: "Office dashboard: fleet and alerts" } },
-      { src: asset("/proyectos/one-driver-express/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer: servicios pendientes", en: "Driver app: pending services" } },
-      { src: asset("/proyectos/one-driver-express/mob-horas.jpg"), kind: "mobile", caption: { es: "App del chofer: horas del mes", en: "Driver app: monthly hours" } },
-      { src: asset("/proyectos/one-driver-express/desk-login.jpg"), kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen" } },
+      { src: asset("/capturas/one-driver-express/desk-vehiculos.jpg"), kind: "desktop", caption: { es: "Panel de oficina: flota y alertas", en: "Office dashboard: fleet and alerts" } },
+      { src: asset("/capturas/one-driver-express/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer: servicios pendientes", en: "Driver app: pending services" } },
+      { src: asset("/capturas/one-driver-express/mob-horas.jpg"), kind: "mobile", caption: { es: "App del chofer: horas del mes", en: "Driver app: monthly hours" } },
+      { src: asset("/capturas/one-driver-express/desk-login.jpg"), kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen" } },
     ],
   },
 ];
