@@ -1,0 +1,37 @@
+/* CV de una página A4, pensado para imprimir a PDF y para que los ATS lean el texto. */
+@page { size: A4; margin: 13mm 14mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #fff; }
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 9.8pt;
+  line-height: 1.45;
+  background: #fff;
+  color: #1f2328;
+}
+a { color: inherit; text-decoration: none; }
+header { padding-bottom: 9pt; border-bottom: 1.5pt solid #0f766e; }
+h1 { font-size: 21pt; line-height: 1.1; letter-spacing: -0.3pt; color: #0b1215; }
+.role { margin-top: 2pt; font-size: 11.5pt; font-weight: 600; color: #0f766e; }
+.contact { margin-top: 6pt; display: flex; flex-wrap: wrap; gap: 2pt 12pt; font-size: 8.6pt; color: #3d444d; }
+.contact span + span::before { content: none; }
+section { margin-top: 11pt; }
+h2 {
+  font-size: 8.6pt; font-weight: 700; letter-spacing: 1.1pt; text-transform: uppercase;
+  color: #0f766e; margin-bottom: 4pt;
+}
+p { color: #2b3137; }
+.job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+.job-title { font-size: 10.2pt; font-weight: 700; color: #0b1215; }
+.job-meta { font-size: 8.6pt; color: #57606a; white-space: nowrap; }
+.job-org { font-size: 9pt; color: #3d444d; margin-bottom: 4pt; }
+ul { padding-left: 11pt; }
+li { margin-bottom: 4pt; }
+li::marker { color: #0f766e; }
+li b { color: #0b1215; }
+.tech { color: #57606a; font-size: 8.4pt; }
+.skills { display: grid; grid-template-columns: 78pt 1fr; gap: 2.5pt 8pt; }
+.skills dt { font-weight: 600; color: #0b1215; }
+.skills dd { color: #2b3137; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; }
+.small { font-size: 8.6pt; color: #57606a; }

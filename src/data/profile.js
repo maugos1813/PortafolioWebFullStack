@@ -11,5 +11,5 @@ export const profile = {
   whatsapp: "https://wa.me/393520308537",
   photo: asset("/maugosphoto1.jpg"),
   // Ruta del CV dentro de /public (por ejemplo "/cv-mauro-agostinelli.pdf"). Vacío = el botón no se muestra.
-  cv: { es: "", en: "" },
+  cv: { es: "/cv/Mauro-Agostinelli-CV-ES.pdf", en: "/cv/Mauro-Agostinelli-CV-EN.pdf" },
 };
