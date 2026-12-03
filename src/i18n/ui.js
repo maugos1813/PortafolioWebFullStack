@@ -8,7 +8,7 @@ export const ui = {
 
     "hero.pitch":
       "Construyo sistemas de gestión, apps móviles y plataformas de rastreo GPS que empresas de transporte usan todos los días. Desde el diseño de la base de datos hasta la app en el móvil del chofer.",
-    "hero.proof.1": "4 sistemas en producción",
+    "hero.proof.1": "3 sistemas en producción",
     "hero.proof.2": "Web + Android/iOS",
     "hero.proof.3": "GPS en tiempo real",
     "hero.proof.4": "Clientes reales",
@@ -68,7 +68,7 @@ export const ui = {
 
     "hero.pitch":
       "I build management systems, mobile apps and GPS tracking platforms that transport companies use every day. From database design to the app on the driver's phone.",
-    "hero.proof.1": "4 systems in production",
+    "hero.proof.1": "3 systems in production",
     "hero.proof.2": "Web + Android/iOS",
     "hero.proof.3": "Real-time GPS",
     "hero.proof.4": "Real clients",

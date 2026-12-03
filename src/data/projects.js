@@ -173,64 +173,6 @@ export const caseStudies = [
       { src: "/proyectos/one-driver-express/desk-login.jpg", kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen" } },
     ],
   },
-  {
-    slug: "onesystec-generale",
-    name: "OneSystec Generale",
-    tagline: {
-      es: "Panel central que controla todas las apps y su acceso por cliente",
-      en: "Control panel that manages every app and each client's access",
-    },
-    client: {
-      es: "En producción · uso interno, conectado a las apps de los clientes",
-      en: "In production · internal tool connected to client apps",
-    },
-    role: {
-      es: "Diseño del producto y desarrollo completo",
-      en: "Product design and full development",
-    },
-    problem: {
-      es: "Con varias apps en producción para distintos clientes, hacía falta un único lugar para activar o suspender cada app, gestionar accesos y bloquear por falta de pago sin tocar cada servidor.",
-      en: "With several apps in production for different clients, there had to be one place to switch each app on or off, manage access and block for non-payment without touching each server.",
-    },
-    solution: {
-      es: "Portal en Next.js al que cada app consulta su estado cada 30 segundos. Desde ahí se enciende o apaga una app, se corta el acceso de un cliente concreto y se crean las cuentas de los titulares.",
-      en: "Next.js portal that every app polls for its status every 30 seconds. From there you can turn an app on or off, cut off a specific client's access and create account-holder accounts.",
-    },
-    flow: [
-      { es: "Apps de clientes", en: "Client apps" },
-      { es: "GET /api/estado cada 30 s", en: "GET /api/estado every 30 s" },
-      "Next.js · Vercel",
-      "PostgreSQL (Neon)",
-    ],
-    highlights: [
-      {
-        es: "Interruptor general por app y por cliente; bloqueo por falta de pago que se revierte en menos de 30 segundos.",
-        en: "Master switch per app and per client; non-payment blocking that can be undone in under 30 seconds.",
-      },
-      {
-        es: "Tolerante a fallos: si el portal no responde, cada app sigue con el último estado conocido.",
-        en: "Fault-tolerant: if the portal is down, each app keeps its last known status.",
-      },
-      {
-        es: "Claves de conexión por app guardadas solo como hash; se muestran una única vez.",
-        en: "Per-app connection keys stored only as hashes and shown just once.",
-      },
-      {
-        es: "Alta de titulares con contraseña temporal que no se guarda y se cambia en el primer inicio de sesión.",
-        en: "Account-holder provisioning with a temporary password that is never stored and must be changed at first login.",
-      },
-      {
-        es: "Verificación automática de conexión y permisos de cada app con pruebas reales.",
-        en: "Automatic verification of each app's connection and permissions with real checks.",
-      },
-    ],
-    stack: ["Next.js 16", "TypeScript", "React", "PostgreSQL", "Neon", "shadcn/ui", "React Hook Form", "Zod", "Vercel"],
-    metrics: [],
-    images: [
-      { src: "/proyectos/onesystec-generale/desk-clientes.jpg", kind: "desktop", caption: { es: "Clientes: acceso por app y bloqueo por falta de pago", en: "Clients: per-app access and non-payment blocking" } },
-      { src: "/proyectos/onesystec-generale/desk-revisiones.jpg", kind: "desktop", caption: { es: "Revisión de cada app antes de activarla", en: "Review of each app before it goes live" } },
-    ],
-  },
 ];
 
 export const sideProjects = [
