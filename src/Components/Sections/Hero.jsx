@@ -3,11 +3,12 @@ import { FiDownload, FiMapPin } from "react-icons/fi";
 import { Button } from "../UI/Button";
 import { useLang } from "../../i18n/LanguageContext";
 import { profile } from "../../data/profile";
+import { asset } from "../../lib/asset";
 
 // Sin animación de entrada: lo primero que ve quien recluta debe estar visible al instante.
 export function Hero() {
   const { t, tr } = useLang();
-  const cv = tr(profile.cv);
+  const cv = asset(tr(profile.cv));
   const proofs = ["hero.proof.1", "hero.proof.2", "hero.proof.3", "hero.proof.4"];
 
   return (

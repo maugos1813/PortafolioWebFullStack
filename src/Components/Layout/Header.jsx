@@ -4,12 +4,13 @@ import { FiMenu, FiX } from "react-icons/fi";
 import { DarkModeToggle } from "../UI/DarkModeToggle";
 import { useLang } from "../../i18n/LanguageContext";
 import { profile } from "../../data/profile";
+import { asset } from "../../lib/asset";
 
 const links = [
-  { href: "/#projects", key: "nav.projects" },
-  { href: "/#stack", key: "nav.stack" },
-  { href: "/#about", key: "nav.about" },
-  { href: "/#contact", key: "nav.contact" },
+  { href: "#projects", key: "nav.projects" },
+  { href: "#stack", key: "nav.stack" },
+  { href: "#about", key: "nav.about" },
+  { href: "#contact", key: "nav.contact" },
 ];
 
 function LangSwitch() {
@@ -35,7 +36,7 @@ export function Header() {
       <div className="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
         <Link to="/" className="flex items-center gap-2 group">
           <img
-            src="/maudevicon.webp"
+            src={asset("/maudevicon.webp")}
             alt=""
             className="w-8 h-8 object-contain transition-transform group-hover:scale-105"
           />
@@ -46,7 +47,7 @@ export function Header() {
 
         <nav className="hidden md:flex gap-8 text-sm text-neutral-600 dark:text-neutral-400">
           {links.map((l) => (
-            <a key={l.key} href={l.href} className="hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
+            <a key={l.key} href={import.meta.env.BASE_URL + l.href} className="hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors">
               {t(l.key)}
             </a>
           ))}
@@ -69,7 +70,7 @@ export function Header() {
       {isOpen && (
         <nav className="md:hidden flex flex-col items-center gap-4 py-6 bg-white dark:bg-black border-t border-neutral-200 dark:border-neutral-800 text-neutral-800 dark:text-neutral-200">
           {links.map((l) => (
-            <a key={l.key} href={l.href} onClick={() => setIsOpen(false)}>
+            <a key={l.key} href={import.meta.env.BASE_URL + l.href} onClick={() => setIsOpen(false)}>
               {t(l.key)}
             </a>
           ))}

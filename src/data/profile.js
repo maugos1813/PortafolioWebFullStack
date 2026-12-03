@@ -1,3 +1,5 @@
+import { asset } from "../lib/asset";
+
 // Datos personales. Todo lo que cambia con frecuencia está aquí, en un solo sitio.
 export const profile = {
   name: "Mauro Agostinelli",
@@ -7,7 +9,7 @@ export const profile = {
   github: "https://github.com/maugos1813",
   linkedin: "https://www.linkedin.com/in/mauro-agostinelli-40444920b/",
   whatsapp: "https://wa.me/393520308537",
-  photo: "/maugosphoto1.jpg",
-  // Ruta del CV en /public (por ejemplo "/cv-mauro-agostinelli.pdf"). Vacío = el botón no se muestra.
+  photo: asset("/maugosphoto1.jpg"),
+  // Ruta del CV dentro de /public (por ejemplo "/cv-mauro-agostinelli.pdf"). Vacío = el botón no se muestra.
   cv: { es: "", en: "" },
 };

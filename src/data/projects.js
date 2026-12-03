@@ -1,3 +1,5 @@
+import { asset } from "../lib/asset";
+
 // Proyectos en producción (casos de estudio) y proyectos personales.
 // Los textos van en { es, en }. Capturas: /public/proyectos/<slug>/, hechas con datos inventados.
 // `images`: { src, kind: "desktop" | "mobile", caption }. La primera de escritorio es la portada de la tarjeta.
@@ -53,10 +55,10 @@ export const caseStudies = [
     stack: ["TypeScript", "Node.js", "Fastify", "Drizzle ORM", "PostgreSQL", "TimescaleDB", "PostGIS", "WebSocket", "JWT", "Argon2", "Zod", "Swagger", "Docker", "React", "Tailwind CSS", "Google Maps", "Capacitor (iOS)"],
     metrics: [],
     images: [
-      { src: "/proyectos/onetrack/desk-inicio.jpg", kind: "desktop", caption: { es: "Inicio: estado de la flota en tiempo real", en: "Home: real-time fleet status" } },
-      { src: "/proyectos/onetrack/mob-inicio.jpg", kind: "mobile", caption: { es: "La misma vista en el móvil", en: "The same view on mobile" } },
-      { src: "/proyectos/onetrack/desk-dispositivo.jpg", kind: "desktop", caption: { es: "Ficha del GPS FMB204: puesta en marcha verificada paso a paso", en: "FMB204 GPS page: step-by-step setup checks" } },
-      { src: "/proyectos/onetrack/desk-conduccion.jpg", kind: "desktop", caption: { es: "Conducción: cada vehículo de la flota, por grupo", en: "Driving: every vehicle in the fleet, by group" } },
+      { src: asset("/proyectos/onetrack/desk-inicio.jpg"), kind: "desktop", caption: { es: "Inicio: estado de la flota en tiempo real", en: "Home: real-time fleet status" } },
+      { src: asset("/proyectos/onetrack/mob-inicio.jpg"), kind: "mobile", caption: { es: "La misma vista en el móvil", en: "The same view on mobile" } },
+      { src: asset("/proyectos/onetrack/desk-dispositivo.jpg"), kind: "desktop", caption: { es: "Ficha del GPS FMB204: puesta en marcha verificada paso a paso", en: "FMB204 GPS page: step-by-step setup checks" } },
+      { src: asset("/proyectos/onetrack/desk-conduccion.jpg"), kind: "desktop", caption: { es: "Conducción: cada vehículo de la flota, por grupo", en: "Driving: every vehicle in the fleet, by group" } },
     ],
   },
   {
@@ -108,9 +110,9 @@ export const caseStudies = [
     stack: ["React 19", "Vite", "Tailwind CSS", "Capacitor", "Google Maps", "Recharts", "Node.js", "Express", "Prisma", "PostgreSQL", "Firebase", "Cloudflare R2", "Resend", "Claude API", "Zod"],
     metrics: [],
     images: [
-      { src: "/proyectos/gestion-transporte/desk-registri.jpg", kind: "desktop", caption: { es: "Registro de servicios del día, con zona, mercancía, estado y chofer", en: "Daily service log with zone, goods, status and driver" } },
-      { src: "/proyectos/gestion-transporte/mob-inicio.jpg", kind: "mobile", caption: { es: "App del chofer (interfaz en italiano)", en: "Driver app (Italian interface)" } },
-      { src: "/proyectos/gestion-transporte/desk-veicoli.jpg", kind: "desktop", caption: { es: "Flota: estado, mantenimiento y kilómetros del mes", en: "Fleet: status, maintenance and monthly mileage" } },
+      { src: asset("/proyectos/gestion-transporte/desk-registri.jpg"), kind: "desktop", caption: { es: "Registro de servicios del día, con zona, mercancía, estado y chofer", en: "Daily service log with zone, goods, status and driver" } },
+      { src: asset("/proyectos/gestion-transporte/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer (interfaz en italiano)", en: "Driver app (Italian interface)" } },
+      { src: asset("/proyectos/gestion-transporte/desk-veicoli.jpg"), kind: "desktop", caption: { es: "Flota: estado, mantenimiento y kilómetros del mes", en: "Fleet: status, maintenance and monthly mileage" } },
     ],
   },
   {
@@ -167,10 +169,10 @@ export const caseStudies = [
     stack: ["Node.js", "Express", "Prisma", "PostgreSQL", "Zod", "JWT", "OpenAPI", "Capacitor", "iOS", "Android", "Telegram Bot API", "Render"],
     metrics: [],
     images: [
-      { src: "/proyectos/one-driver-express/desk-vehiculos.jpg", kind: "desktop", caption: { es: "Panel de oficina: flota y alertas", en: "Office dashboard: fleet and alerts" } },
-      { src: "/proyectos/one-driver-express/mob-inicio.jpg", kind: "mobile", caption: { es: "App del chofer: servicios pendientes", en: "Driver app: pending services" } },
-      { src: "/proyectos/one-driver-express/mob-horas.jpg", kind: "mobile", caption: { es: "App del chofer: horas del mes", en: "Driver app: monthly hours" } },
-      { src: "/proyectos/one-driver-express/desk-login.jpg", kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen" } },
+      { src: asset("/proyectos/one-driver-express/desk-vehiculos.jpg"), kind: "desktop", caption: { es: "Panel de oficina: flota y alertas", en: "Office dashboard: fleet and alerts" } },
+      { src: asset("/proyectos/one-driver-express/mob-inicio.jpg"), kind: "mobile", caption: { es: "App del chofer: servicios pendientes", en: "Driver app: pending services" } },
+      { src: asset("/proyectos/one-driver-express/mob-horas.jpg"), kind: "mobile", caption: { es: "App del chofer: horas del mes", en: "Driver app: monthly hours" } },
+      { src: asset("/proyectos/one-driver-express/desk-login.jpg"), kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen" } },
     ],
   },
 ];
@@ -183,7 +185,7 @@ export const sideProjects = [
       en: "Users REST API with sign-up, login, roles (user/admin), JWT-protected routes and interactive Swagger docs.",
     },
     stack: ["Node.js", "Express", "MySQL", "JWT", "Bcrypt", "Swagger"],
-    image: "/swagger.png",
+    image: asset("/swagger.png"),
     demoLink: "https://auth-roles-api-production.up.railway.app/api/docs/",
     repoLink: "https://github.com/maugos1813/auth-roles-api",
   },
@@ -194,7 +196,7 @@ export const sideProjects = [
       en: "Merges images and multiple PDFs into a single document, with drag and drop and page ordering, all in the browser.",
     },
     stack: ["React", "Tailwind CSS"],
-    image: "/maugospdfs.png",
+    image: asset("/maugospdfs.png"),
     demoLink: "https://maugospdf.netlify.app/",
     repoLink: "https://github.com/maugos1813/PDF",
   },
@@ -205,7 +207,7 @@ export const sideProjects = [
       en: "Store for website templates organized by complexity level, with live preview.",
     },
     stack: ["React", "Tailwind CSS", "React Router"],
-    image: "/plantillaservices.png",
+    image: asset("/plantillaservices.png"),
     demoLink: "https://maudevtech.netlify.app/",
     repoLink: "https://github.com/maugos1813/Maudev",
   },
