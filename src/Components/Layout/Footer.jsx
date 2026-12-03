@@ -1,23 +1,22 @@
-// Components/Layout/Footer.jsx
-import { DarkModeToggle } from "../UI/DarkModeToggle.jsx";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { useLang } from "../../i18n/LanguageContext";
+import { profile } from "../../data/profile";
 
 export function Footer() {
+  const { t } = useLang();
   return (
-    <footer className="
-      py-10
-      px-6
-      max-w-5xl mx-auto
-      flex flex-col md:flex-row items-center justify-center
-      text-center md:text-center
-      text-sm text-neutral-500 dark:text-neutral-400
-      border-t border-neutral-200 dark:border-neutral-800
-      transition-colors
-      gap-4
-    ">
-      <span>© {new Date().getFullYear()} MauDev. All rights reserved 😄.</span>
-      {/* <div className="mt-4 md:mt-0">
-        <DarkModeToggle /> 
-      </div> */}
+    <footer className="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-neutral-500 dark:text-neutral-400 border-t border-neutral-200 dark:border-neutral-800">
+      <span>
+        © {new Date().getFullYear()} {profile.name}. {t("footer.rights")}
+      </span>
+      <div className="flex gap-4 text-lg">
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="hover:text-neutral-900 dark:hover:text-neutral-100">
+          <FaGithub />
+        </a>
+        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-neutral-900 dark:hover:text-neutral-100">
+          <FaLinkedin />
+        </a>
+      </div>
     </footer>
   );
 }

@@ -1,10 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/maudevicon.webp" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio MauDev</title>
+    <title>Mauro Agostinelli · Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Desarrollador Full Stack en Italia. Construyo sistemas de gestión, apps Android/iOS y plataformas de rastreo GPS en producción con React, Node.js, TypeScript y PostgreSQL."
+    />
+    <meta name="author" content="Mauro Agostinelli" />
+    <link rel="icon" type="image/webp" href="/maudevicon.webp" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://portafolio-maudev.netlify.app/" />
+    <meta property="og:title" content="Mauro Agostinelli · Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Sistemas de gestión, apps Android/iOS y rastreo GPS que empresas reales usan cada día. React, Node.js, TypeScript, PostgreSQL."
+    />
+    <meta property="og:image" content="https://portafolio-maudev.netlify.app/maudevicon.png" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Aplica el tema guardado antes de pintar, para evitar el parpadeo blanco. -->
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

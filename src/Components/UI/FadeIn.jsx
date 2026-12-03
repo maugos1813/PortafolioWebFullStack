@@ -1,22 +1,19 @@
-import { useRef } from "react";
-import { motion, useAnimation } from "framer-motion";
-import { useInView } from "react-intersection-observer";
+import { motion } from "framer-motion";
 
-export function FadeIn({ children, delay = 0 }) {
-  const controls = useAnimation();
-  const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
+const MotionDiv = motion.div;
 
-  if (inView) {
-    controls.start({ opacity: 1, y: 0, transition: { duration: 0.6, delay } });
-  }
-
+// Aparición corta y sutil: el contenido se muestra en cuanto asoma en pantalla,
+// sin dejar huecos vacíos mientras se hace scroll.
+export function FadeIn({ children, delay = 0, className }) {
   return (
-    <motion.div
-      ref={ref}
-      initial={{ opacity: 0, y: 12 }}
-      animate={controls}
+    <MotionDiv
+      className={className}
+      initial={{ opacity: 0, y: 8 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.05, margin: "0px 0px -40px 0px" }}
+      transition={{ duration: 0.35, delay: Math.min(delay, 0.15), ease: "easeOut" }}
     >
       {children}
-    </motion.div>
+    </MotionDiv>
   );
 }

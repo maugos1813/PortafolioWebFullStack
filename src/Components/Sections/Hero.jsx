@@ -1,49 +1,77 @@
-import { FadeIn } from "../UI/FadeIn";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FiDownload, FiMapPin } from "react-icons/fi";
 import { Button } from "../UI/Button";
+import { useLang } from "../../i18n/LanguageContext";
+import { profile } from "../../data/profile";
 
+// Sin animación de entrada: lo primero que ve quien recluta debe estar visible al instante.
 export function Hero() {
+  const { t, tr } = useLang();
+  const cv = tr(profile.cv);
+  const proofs = ["hero.proof.1", "hero.proof.2", "hero.proof.3", "hero.proof.4"];
+
   return (
-    <section className="h-screen flex flex-col md:flex-row items-center justify-center px-6 md:px-20 text-center md:text-left gap-12 mb-24">
-      <div className="flex-1 flex flex-col justify-center gap-6">
-        <FadeIn delay={0.1}>
-          <h1 className="pt-24 text-5xl md:text-6xl font-semibold text-neutral-900 dark:text-neutral-200 transition-colors">
-            Full Stack Web Developer
+    <section className="min-h-svh flex flex-col-reverse md:flex-row items-center justify-center gap-12 pt-28 pb-16">
+      <div className="flex-1 flex flex-col gap-6 text-center md:text-left">
+        <p className="inline-flex items-center gap-1.5 self-center md:self-start text-sm text-neutral-500 dark:text-neutral-400">
+          <FiMapPin aria-hidden /> {tr(profile.location)}
+        </p>
+
+        <div>
+          <h1 className="text-5xl md:text-6xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
+            {profile.name}
           </h1>
-        </FadeIn>
-
-        <FadeIn delay={0.3}>
-          <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl transition-colors">
-            Desarrollo aplicaciones web modernas, rápidas y escalables con foco en
-            experiencia de usuario y arquitectura limpia.
+          <p className="mt-3 text-2xl md:text-3xl font-medium text-neutral-500 dark:text-neutral-400">
+            {tr(profile.role)}
           </p>
-        </FadeIn>
+        </div>
 
-        <FadeIn delay={0.5}>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <Button
-              onClick={() => document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })}
+        <p className="text-lg text-neutral-600 dark:text-neutral-300 max-w-2xl leading-relaxed">
+          {t("hero.pitch")}
+        </p>
+
+        <ul className="flex flex-wrap gap-2 justify-center md:justify-start">
+          {proofs.map((k) => (
+            <li
+              key={k}
+              className="text-xs font-medium px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-700 dark:bg-neutral-800 dark:text-neutral-200"
             >
-              Ver proyectos
+              {t(k)}
+            </li>
+          ))}
+        </ul>
+
+        <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start items-center">
+          <Button href="#projects">{t("hero.cta.projects")}</Button>
+          {cv ? (
+            <Button href={cv} variant="secondary" download>
+              <FiDownload aria-hidden /> {t("hero.cta.cv")}
             </Button>
-            <Button
-              variant="secondary"
-              onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-            >
-              Contactar
+          ) : (
+            <Button href="#contact" variant="secondary">
+              {t("hero.cta.contact")}
             </Button>
+          )}
+          <div className="flex gap-3 text-2xl text-neutral-600 dark:text-neutral-300 sm:ml-2">
+            <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="hover:text-neutral-900 dark:hover:text-white">
+              <FaGithub />
+            </a>
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-neutral-900 dark:hover:text-white">
+              <FaLinkedin />
+            </a>
           </div>
-        </FadeIn>
+        </div>
       </div>
 
-      <FadeIn delay={0.6}>
-        <div className="flex-1 flex justify-center md:justify-end mt-[30%]">
-          <img
-            src="/maugosphoto1.jpg"
-            alt="Mi foto"
-            className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover shadow-lg"
-          />
-        </div>
-      </FadeIn>
+      <div className="flex-shrink-0">
+        <img
+          src={profile.photo}
+          alt={t("hero.photoAlt")}
+          width="288"
+          height="288"
+          className="w-48 h-48 md:w-72 md:h-72 rounded-full object-cover shadow-lg ring-4 ring-white dark:ring-neutral-900"
+        />
+      </div>
     </section>
   );
 }
