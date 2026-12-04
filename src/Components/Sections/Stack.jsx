@@ -89,34 +89,64 @@ const groups = [
   },
 ];
 
+// Núcleo: lo que uso a diario, destacado arriba. El resto de `groups` va en "También he usado".
+const core = [
+  ["React", SiReact, "#61DAFB", "Frontend"],
+  ["TypeScript", SiTypescript, "#3178C6", { es: "Lenguaje", en: "Language", it: "Linguaggio" }],
+  ["Node.js", SiNodedotjs, "#5FA04E", "Backend"],
+  ["PostgreSQL", SiPostgresql, "#4169E1", { es: "Base de datos", en: "Database", it: "Database" }],
+  ["Capacitor", SiCapacitor, "#119EFF", { es: "Apps Android / iOS", en: "Android / iOS apps", it: "App Android / iOS" }],
+  ["Tailwind CSS", SiTailwindcss, "#06B6D4", { es: "Estilos", en: "Styling", it: "Stile" }],
+  ["Prisma", SiPrisma, undefined, "ORM"],
+  ["Docker", SiDocker, "#2496ED", { es: "Despliegue", en: "Deployment", it: "Rilascio" }],
+];
+const coreNames = new Set(core.map(([name]) => name));
+
 export function Stack() {
   const { t, tr } = useLang();
   return (
     <Section id="stack" title={t("stack.title")} subtitle={t("stack.subtitle")}>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {groups.map((g, i) => (
-          <FadeIn key={i} delay={i * 0.03}>
-            <div className="h-full rounded-2xl border border-neutral-200 dark:border-neutral-800 p-6">
-              <h3 className="font-semibold mb-4 text-neutral-900 dark:text-neutral-100">{tr(g.title)}</h3>
-              <ul className="space-y-2.5">
-                {g.items.map((item, j) => {
-                  const [label, Icon, color] = item;
-                  return (
-                  <li key={j} className="flex items-center gap-3 text-sm text-neutral-700 dark:text-neutral-300">
-                    <Icon
-                      aria-hidden
-                      className="shrink-0 text-lg text-neutral-800 dark:text-neutral-200"
-                      style={color ? { color } : undefined}
-                    />
-                    <span>{tr(label)}</span>
-                  </li>
-                  );
-                })}
-              </ul>
+      <h3 className="text-sm font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-5">
+        {t("stack.core")}
+      </h3>
+      <ul className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        {core.map((item, i) => {
+          const [name, Icon, color, area] = item;
+          return (
+            <li key={name}>
+              <FadeIn delay={i * 0.03} className="h-full flex items-center gap-3 rounded-2xl border border-neutral-200 dark:border-neutral-800 p-4">
+                <Icon
+                  aria-hidden
+                  className="shrink-0 text-3xl text-neutral-800 dark:text-neutral-200"
+                  style={color ? { color } : undefined}
+                />
+                <span className="min-w-0">
+                  <span className="block font-semibold text-neutral-900 dark:text-neutral-100">{name}</span>
+                  <span className="block text-xs text-neutral-500 dark:text-neutral-400">{tr(area)}</span>
+                </span>
+              </FadeIn>
+            </li>
+          );
+        })}
+      </ul>
+
+      <h3 className="mt-14 text-sm font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-5">
+        {t("stack.also")}
+      </h3>
+      <dl className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-6">
+        {groups.map((g, i) => {
+          const rest = g.items.filter((item) => !coreNames.has(item[0]));
+          if (!rest.length) return null;
+          return (
+            <div key={i}>
+              <dt className="font-medium text-neutral-900 dark:text-neutral-100 mb-1.5">{tr(g.title)}</dt>
+              <dd className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+                {rest.map((item) => tr(item[0])).join(" · ")}
+              </dd>
             </div>
-          </FadeIn>
-        ))}
-      </div>
+          );
+        })}
+      </dl>
     </Section>
   );
 }

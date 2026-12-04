@@ -47,14 +47,14 @@ export function Header() {
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors">
-      <div className="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
-        <Link to="/" className="flex items-center gap-2 group">
+      <div className="max-w-6xl mx-auto flex justify-between items-center gap-3 px-4 sm:px-6 py-4">
+        <Link to="/" className="flex items-center gap-2 group min-w-0">
           <img
             src={asset("/maudevicon.webp")}
             alt=""
-            className="w-8 h-8 object-contain transition-transform group-hover:scale-105"
+            className="w-8 h-8 shrink-0 object-contain transition-transform group-hover:scale-105"
           />
-          <span className="text-base font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
+          <span className="text-sm sm:text-base font-semibold tracking-tight whitespace-nowrap text-neutral-900 dark:text-neutral-100">
             {profile.name}
           </span>
         </Link>
@@ -67,7 +67,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <LangSwitch />
           <DarkModeToggle />
           <button

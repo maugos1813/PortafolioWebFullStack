@@ -9,14 +9,23 @@ import { asset } from "../../lib/asset";
 export function Hero() {
   const { t, tr } = useLang();
   const cv = asset(tr(profile.cv));
-  const proofs = ["hero.proof.1", "hero.proof.2", "hero.proof.3", "hero.proof.4"];
+  const proofs = ["hero.proof.1", "hero.proof.2", "hero.proof.3"];
 
   return (
-    <section className="min-h-svh flex flex-col-reverse md:flex-row items-center justify-center gap-12 pt-28 pb-16">
+    <section className="flex flex-col-reverse md:flex-row items-center justify-center gap-10 md:gap-12 pt-28 pb-16 md:pt-40 md:pb-24">
       <div className="flex-1 flex flex-col gap-6 text-center md:text-left">
-        <p className="inline-flex items-center gap-1.5 self-center md:self-start text-sm text-neutral-500 dark:text-neutral-400">
-          <FiMapPin aria-hidden /> {tr(profile.location)}
-        </p>
+        <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-2 text-sm">
+          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-200 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950/50 px-3 py-1 font-medium text-emerald-800 dark:text-emerald-300">
+            <span className="relative flex h-2 w-2" aria-hidden>
+              <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-60 motion-safe:animate-ping" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+            </span>
+            {t("hero.available")}
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-neutral-500 dark:text-neutral-400">
+            <FiMapPin aria-hidden /> {tr(profile.location)}
+          </span>
+        </div>
 
         <div>
           <h1 className="text-5xl md:text-6xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
