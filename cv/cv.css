@@ -35,3 +35,9 @@ li b { color: #0b1215; }
 .skills dd { color: #2b3137; }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; }
 .small { font-size: 8.6pt; color: #57606a; }
+.privacy { margin-top: 12pt; font-size: 7.4pt; color: #6e7781; }
+/* El italiano es más largo: se compacta un poco para que quepa en una página. */
+.tight { font-size: 9.5pt; line-height: 1.42; }
+.tight section { margin-top: 9pt; }
+.tight li { margin-bottom: 3pt; }
+.tight .privacy { margin-top: 8pt; }

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Mauro Agostinelli — CV Sviluppatore Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css" />
+</head>
+<body class="tight">
+  <header>
+    <h1>Mauro Agostinelli</h1>
+    <div class="role">Sviluppatore Full Stack · React · Node.js · TypeScript · PostgreSQL</div>
+    <div class="contact">
+      <span>Italia · disponibile anche da remoto</span>
+      <a href="mailto:maufabagosgam@gmail.com">maufabagosgam@gmail.com</a>
+      <a href="https://wa.me/393520308537">+39 352 030 8537</a>
+      <a href="https://maugos1813.github.io/PortafolioWebFullStack/">maugos1813.github.io/PortafolioWebFullStack</a>
+      <a href="https://github.com/maugos1813">github.com/maugos1813</a>
+      <a href="https://www.linkedin.com/in/mauro-agostinelli-40444920b/">linkedin.com/in/mauro-agostinelli-40444920b</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profilo</h2>
+    <p>
+      Sviluppatore Full Stack che progetta, realizza e mantiene software in produzione per aziende di trasporto in
+      Italia: gestionali web, app Android/iOS e una piattaforma proprietaria di tracciamento GPS in tempo reale. Seguo
+      l'intero ciclo —analisi con il cliente, database, API, frontend, app mobile, rilascio e assistenza— con attenzione
+      al codice manutenibile: validazione dei dati, permessi per ruolo, API documentate e test dove contano di più.
+    </p>
+  </section>
+
+  <section>
+    <h2>Esperienza</h2>
+    <div class="job-head">
+      <div class="job-title">Sviluppatore Full Stack · Libero professionista</div>
+      <div class="job-meta">2026 – oggi</div>
+    </div>
+    <div class="job-org">OneSystec · Italia — tre sistemi in uso quotidiano presso aziende di trasporto</div>
+    <ul>
+      <li>
+        <b>OneTrack — piattaforma di tracciamento GPS per flotte.</b> Server TCP che riceve e decodifica il protocollo
+        binario Teltonika Codec 8 / 8 Extended (CRC-16, verificato sui frame ufficiali del produttore); PostgreSQL con
+        TimescaleDB e PostGIS; API REST e WebSocket multi-azienda; “Accedi con OneTrack” (OAuth) per app di terze parti;
+        dashboard web e iOS.
+        <div class="tech">TypeScript · Fastify · Drizzle ORM · PostgreSQL · WebSocket · React · Capacitor · Docker</div>
+      </li>
+      <li>
+        <b>Gestionale per aziende di trasporto — web + app Android/iOS.</b> Servizi, compensi autisti a km e a ore,
+        contabilità, flotta e scadenze, multe, risorse umane e portale clienti in un'unica piattaforma. GPS in
+        background, notifiche push, PDF e report Excel, file su Cloudflare R2 e un bot Telegram che registra i servizi
+        da testo, con l'IA (Claude) usata solo come fallback per contenere i costi.
+        <div class="tech">React 19 · Capacitor · Node.js · Express · Prisma · PostgreSQL · Firebase · Claude API</div>
+      </li>
+      <li>
+        <b>ONE DRIVER Express — app per autisti e pannello d'ufficio.</b> API REST documentata con OpenAPI (25+ moduli,
+        26 tabelle): servizi e ore, carburante, pedaggi, buste paga, permessi e presenze; accessi per ruolo e area,
+        limite ai tentativi di login e guida d'uso per gli autisti.
+        <div class="tech">Node.js · Express · Prisma · PostgreSQL · Zod · JWT · Capacitor</div>
+      </li>
+      <li>
+        <b>Rilascio e gestione:</b> Vercel, Render, Railway e Neon; pubblicazione delle app mobile; assistenza diretta
+        agli utenti ed evoluzione continua in base alle esigenze del cliente.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Progetti personali</h2>
+    <ul>
+      <li><b>User Management API</b> — registrazione, login, ruoli e rotte protette con JWT, documentata con Swagger.
+        <span class="tech">Node.js · Express · MySQL</span></li>
+      <li><b>PDF Builder</b> — unisce immagini e PDF in un unico documento direttamente nel browser.
+        <span class="tech">React · Tailwind CSS</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Competenze tecniche</h2>
+    <dl class="skills">
+      <dt>Frontend</dt><dd>React, TypeScript, JavaScript, Next.js, Vite, Tailwind CSS, React Router, Recharts, Google Maps</dd>
+      <dt>Mobile</dt><dd>Capacitor (Android / iOS), notifiche push (Firebase), GPS in background, lettura QR</dd>
+      <dt>Backend</dt><dd>Node.js, Express, Fastify, API REST, WebSocket, TCP e protocolli binari, JWT / OAuth, Zod, OpenAPI</dd>
+      <dt>Dati</dt><dd>PostgreSQL, TimescaleDB, PostGIS, Prisma, Drizzle ORM, MySQL</dd>
+      <dt>Cloud e DevOps</dt><dd>Docker, Git, GitHub Actions, Vercel, Render, Railway, Netlify, Neon, Cloudflare R2 (S3)</dd>
+      <dt>Integrazioni</dt><dd>Claude API, Telegram Bot API, email (Resend, IMAP), generazione PDF ed Excel</dd>
+    </dl>
+  </section>
+
+  <section class="two-col">
+    <div>
+      <h2>Formazione</h2>
+      <p><b>Bootcamp in Sviluppo Web Full Stack</b></p>
+      <p class="small">Formazione intensiva in sviluppo web frontend e backend</p>
+    </div>
+    <div>
+      <h2>Lingue</h2>
+      <p>Spagnolo (madrelingua) · Italiano · Inglese</p>
+    </div>
+  </section>
+
+  <p class="privacy">
+    Autorizzo il trattamento dei dati personali contenuti nel presente curriculum vitae ai sensi del Regolamento UE
+    2016/679 (GDPR) e del D.Lgs. 196/2003.
+  </p>
+</body>
+</html>
