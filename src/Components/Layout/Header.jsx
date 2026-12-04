@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FiMenu, FiX } from "react-icons/fi";
 import { DarkModeToggle } from "../UI/DarkModeToggle";
-import { useLang } from "../../i18n/LanguageContext";
+import { languages, useLang } from "../../i18n/LanguageContext";
 import { profile } from "../../data/profile";
 import { asset } from "../../lib/asset";
 
@@ -16,14 +16,28 @@ const links = [
 function LangSwitch() {
   const { lang, setLang, t } = useLang();
   return (
-    <button
-      onClick={() => setLang(lang === "es" ? "en" : "es")}
-      className="text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+    <div
+      role="group"
       aria-label={t("lang.switch")}
-      title={t("lang.switch")}
+      className="flex items-center rounded-lg border border-neutral-300 dark:border-neutral-700 p-0.5 text-[11px] font-semibold"
     >
-      {lang === "es" ? "EN" : "ES"}
-    </button>
+      {languages.map(({ code, label }) => (
+        <button
+          key={code}
+          onClick={() => setLang(code)}
+          aria-pressed={lang === code}
+          lang={code}
+          title={label}
+          className={`px-1.5 py-1 rounded-md uppercase transition-colors ${
+            lang === code
+              ? "bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900"
+              : "text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-neutral-100"
+          }`}
+        >
+          {code}
+        </button>
+      ))}
+    </div>
   );
 }
 

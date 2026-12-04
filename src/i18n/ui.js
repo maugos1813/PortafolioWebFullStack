@@ -1,4 +1,4 @@
-// Textos de la interfaz en español e inglés.
+// Textos de la interfaz en español, inglés e italiano.
 export const ui = {
   es: {
     "nav.projects": "Proyectos",
@@ -55,7 +55,7 @@ export const ui = {
     "contact.email": "Email",
 
     "footer.rights": "Todos los derechos reservados.",
-    "lang.switch": "English",
+    "lang.switch": "Idioma",
     "theme.toggle": "Cambiar tema claro/oscuro",
     "menu.toggle": "Abrir o cerrar menú",
     "close": "Cerrar",
@@ -115,9 +115,69 @@ export const ui = {
     "contact.email": "Email",
 
     "footer.rights": "All rights reserved.",
-    "lang.switch": "Español",
+    "lang.switch": "Language",
     "theme.toggle": "Toggle light/dark theme",
     "menu.toggle": "Open or close menu",
     "close": "Close",
+  },
+  it: {
+    "nav.projects": "Progetti",
+    "nav.stack": "Stack",
+    "nav.about": "Chi sono",
+    "nav.contact": "Contatti",
+
+    "hero.pitch":
+      "Sviluppo gestionali, app mobile e piattaforme di tracciamento GPS che le aziende di trasporto usano ogni giorno. Dalla progettazione del database fino all'app sul telefono dell'autista.",
+    "hero.proof.1": "3 sistemi in produzione",
+    "hero.proof.2": "Web + Android/iOS",
+    "hero.proof.3": "GPS in tempo reale",
+    "hero.proof.4": "Clienti reali",
+    "hero.cta.projects": "Vedi i progetti",
+    "hero.cta.contact": "Contattami",
+    "hero.cta.cv": "Scarica il CV",
+    "hero.photoAlt": "Foto di Mauro Agostinelli",
+
+    "cases.title": "Progetti in produzione",
+    "cases.subtitle":
+      "Software che oggi usano aziende reali. Il codice è privato per accordo con i clienti; qui spiego quale problema risolve e come è costruito.",
+    "cases.more": "Leggi il caso completo",
+
+    "case.back": "Torna ai progetti",
+    "case.role": "Il mio ruolo",
+    "case.problem": "Il problema",
+    "case.solution": "La soluzione",
+    "case.architecture": "Architettura",
+    "case.highlights": "Gli aspetti tecnici più rilevanti",
+    "case.results": "Risultati",
+    "case.stack": "Stack",
+    "case.notFound": "Progetto non trovato.",
+    "case.next": "Progetto successivo",
+    "case.screens": "Schermate",
+    "case.demoData": "Schermate dell'app reale con dati e marchio di esempio: non compare nessun dato né nome dei clienti.",
+
+    "stack.title": "Stack tecnologico",
+    "stack.subtitle": "Quello che uso in produzione, non solo nei tutorial.",
+
+    "side.title": "Progetti personali",
+    "side.subtitle": "Progetti open source per fare pratica e provare idee.",
+    "side.demo": "Vedi la demo",
+    "side.code": "Vedi il codice",
+
+    "about.title": "Chi sono",
+    "about.p1":
+      "Lavoro direttamente con le aziende: capisco come operano, propongo la soluzione e seguo l'intero ciclo: database, API, web, app mobile, rilascio e assistenza. Oggi mantengo diverse applicazioni in produzione che gestiscono flotte, autisti, servizi e pagamenti.",
+    "about.p2":
+      "Tengo al codice manutenibile: validazione dei dati, permessi per ruolo, API documentate e test dove contano di più, come nel parser del protocollo GPS. Uso l'IA come strumento di lavoro e all'interno dei prodotti quando porta valore, tenendo i costi sotto controllo.",
+
+    "contact.title": "Parliamone",
+    "contact.subtitle":
+      "Cerco una posizione come Sviluppatore Full Stack, da remoto o in Italia. Scrivimi e ti rispondo al più presto.",
+    "contact.email": "Email",
+
+    "footer.rights": "Tutti i diritti riservati.",
+    "lang.switch": "Lingua",
+    "theme.toggle": "Cambia tema chiaro/scuro",
+    "menu.toggle": "Apri o chiudi il menu",
+    "close": "Chiudi",
   },
 };

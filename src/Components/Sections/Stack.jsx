@@ -29,14 +29,14 @@ const groups = [
     ],
   },
   {
-    title: { es: "Móvil", en: "Mobile" },
+    title: { es: "Móvil", en: "Mobile", it: "Mobile" },
     items: [
       ["Capacitor", SiCapacitor, "#119EFF"],
       ["Android", SiAndroid, "#3DDC84"],
       ["iOS", SiApple],
-      [{ es: "Notificaciones push (Firebase)", en: "Push notifications (Firebase)" }, SiFirebase, "#FFCA28"],
-      [{ es: "GPS en segundo plano", en: "Background GPS" }, TbGps, "#10B981"],
-      [{ es: "Lector QR / códigos de barras", en: "QR / barcode scanning" }, TbQrcode],
+      [{ es: "Notificaciones push (Firebase)", en: "Push notifications (Firebase)", it: "Notifiche push (Firebase)" }, SiFirebase, "#FFCA28"],
+      [{ es: "GPS en segundo plano", en: "Background GPS", it: "GPS in background" }, TbGps, "#10B981"],
+      [{ es: "Lector QR / códigos de barras", en: "QR / barcode scanning", it: "Lettura QR / codici a barre" }, TbQrcode],
     ],
   },
   {
@@ -47,14 +47,14 @@ const groups = [
       ["Fastify", SiFastify],
       ["REST APIs", TbApi, "#6366F1"],
       ["WebSocket", TbPlugConnected, "#8B5CF6"],
-      [{ es: "TCP y protocolos binarios", en: "TCP & binary protocols" }, TbBinary, "#F97316"],
+      [{ es: "TCP y protocolos binarios", en: "TCP & binary protocols", it: "TCP e protocolli binari" }, TbBinary, "#F97316"],
       ["JWT · OAuth", SiJsonwebtokens, "#D63AFF"],
       ["Zod", SiZod, "#3E67B1"],
       ["OpenAPI / Swagger", SiSwagger, "#85EA2D"],
     ],
   },
   {
-    title: { es: "Bases de datos", en: "Databases" },
+    title: { es: "Bases de datos", en: "Databases", it: "Database" },
     items: [
       ["PostgreSQL", SiPostgresql, "#4169E1"],
       ["TimescaleDB", SiTimescale, "#FDB515"],
@@ -78,13 +78,13 @@ const groups = [
     ],
   },
   {
-    title: { es: "Integraciones e IA", en: "Integrations & AI" },
+    title: { es: "Integraciones e IA", en: "Integrations & AI", it: "Integrazioni e IA" },
     items: [
       ["Claude API", SiClaude, "#D97757"],
       ["Telegram Bot API", SiTelegram, "#26A5E4"],
       ["Email (Resend, IMAP)", FiMail, "#EF4444"],
-      [{ es: "Generación de PDF y Excel", en: "PDF & Excel generation" }, TbFileTypePdf, "#DC2626"],
-      [{ es: "Dispositivos GPS Teltonika", en: "Teltonika GPS devices" }, FiRadio, "#0EA5E9"],
+      [{ es: "Generación de PDF y Excel", en: "PDF & Excel generation", it: "Generazione PDF ed Excel" }, TbFileTypePdf, "#DC2626"],
+      [{ es: "Dispositivos GPS Teltonika", en: "Teltonika GPS devices", it: "Dispositivi GPS Teltonika" }, FiRadio, "#0EA5E9"],
     ],
   },
 ];

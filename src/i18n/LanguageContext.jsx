@@ -3,10 +3,20 @@ import { ui } from "./ui";
 
 const LanguageContext = createContext(null);
 
+// eslint-disable-next-line react-refresh/only-export-components
+export const languages = [
+  { code: "es", label: "Español" },
+  { code: "en", label: "English" },
+  { code: "it", label: "Italiano" },
+];
+const codes = languages.map((l) => l.code);
+
+// Idioma guardado; si no hay, el del navegador; si no es ninguno de los tres, inglés.
 const initialLang = () => {
   const stored = localStorage.getItem("lang");
-  if (stored === "es" || stored === "en") return stored;
-  return navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
+  if (codes.includes(stored)) return stored;
+  const browser = navigator.language?.toLowerCase().slice(0, 2);
+  return codes.includes(browser) ? browser : "en";
 };
 
 export function LanguageProvider({ children }) {
@@ -17,7 +27,7 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = lang;
   }, [lang]);
 
-  // tr() acepta un texto simple o un objeto { es, en }.
+  // tr() acepta un texto simple o un objeto { es, en, it }.
   const tr = (value) =>
     value && typeof value === "object" && !Array.isArray(value) && "es" in value
       ? value[lang] ?? value.es
