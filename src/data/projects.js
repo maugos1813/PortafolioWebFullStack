@@ -209,6 +209,18 @@ export const caseStudies = [
 
 export const sideProjects = [
   {
+    title: "GamaAgostinelli",
+    description: {
+      es: "Web de mi servicio de creación de landing pages para clínicas y negocios: calculadora de ROI, comparativa, precios, portfolio, FAQ, formulario de contacto con EmailJS, WhatsApp y tema claro/oscuro con varios colores.",
+      en: "Website for my landing page service for clinics and small businesses: ROI calculator, comparison, pricing, portfolio, FAQ, contact form with EmailJS, WhatsApp and light/dark theme with several color schemes.",
+      it: "Sito del mio servizio di creazione di landing page per cliniche e attività: calcolatore del ROI, confronto, prezzi, portfolio, FAQ, modulo di contatto con EmailJS, WhatsApp e tema chiaro/scuro con più colori.",
+    },
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Framer Motion", "EmailJS", "Vercel"],
+    image: asset("/gamaagostinelli.jpg"),
+    demoLink: "https://gamaagostinelli.cl/",
+    repoLink: "https://github.com/maugos1813/GamaAgostinelli",
+  },
+  {
     title: "User Management API",
     description: {
       es: "API REST de usuarios con registro, login, roles (user/admin), rutas protegidas con JWT y documentación interactiva con Swagger.",
