@@ -3,6 +3,7 @@ import { asset } from "../lib/asset";
 // Proyectos en producción (casos de estudio) y proyectos personales.
 // Los textos van en { es, en, it }. Capturas: /public/capturas/<slug>/, hechas con datos inventados.
 // `images`: { src, kind: "desktop" | "mobile", caption }. La primera de escritorio es la portada de la tarjeta.
+// `links` (opcional): { live, repo }. `screensNote` (opcional): sustituye la nota de capturas con datos de ejemplo.
 // `metrics`: añade aquí números reales (usuarios, vehículos, servicios al mes...). Vacío = no se muestra.
 
 export const caseStudies = [
@@ -205,21 +206,86 @@ export const caseStudies = [
       { src: asset("/capturas/one-driver-express/desk-login.jpg"), kind: "desktop", caption: { es: "Pantalla de acceso", en: "Sign-in screen", it: "Schermata di accesso" } },
     ],
   },
+  {
+    slug: "gamaagostinelli",
+    name: "GamaAgostinelli",
+    tagline: {
+      es: "Web de mi servicio de landing pages para clínicas y negocios, en producción con dominio propio",
+      en: "Website for my landing page service for clinics and small businesses, live on its own domain",
+      it: "Sito del mio servizio di landing page per cliniche e attività, in produzione su dominio proprio",
+    },
+    client: {
+      es: "En producción · negocio propio en Chile",
+      en: "In production · my own business in Chile",
+      it: "In produzione · attività propria in Cile",
+    },
+    role: {
+      es: "Negocio propio: diseño, desarrollo, textos, despliegue y mantenimiento",
+      en: "My own business: design, development, copywriting, deployment and maintenance",
+      it: "Attività propria: design, sviluppo, testi, rilascio e manutenzione",
+    },
+    problem: {
+      es: "Necesitaba un canal propio para conseguir clientes: una web que explicara la oferta a clínicas y negocios, mostrara ejemplos reales y convirtiera visitas en conversaciones.",
+      en: "I needed my own channel to win clients: a website that explains the offer to clinics and small businesses, shows real examples and turns visits into conversations.",
+      it: "Mi serviva un canale proprio per trovare clienti: un sito che spiegasse l'offerta a cliniche e attività, mostrasse esempi reali e trasformasse le visite in conversazioni.",
+    },
+    solution: {
+      es: "Landing de una sola página pensada para convertir: propuesta de valor, problemas del cliente, comparativa con una web tradicional, ejemplos de landings para clínicas, testimonios y contacto, con formulario que llega por email, WhatsApp siempre visible y una barra de llamada a la acción que aparece al hacer scroll.",
+      en: "A single-page landing built to convert: value proposition, client pain points, a comparison with a traditional website, sample landings for clinics, testimonials and contact, with a form delivered by email, an always-visible WhatsApp button and a call-to-action bar that appears on scroll.",
+      it: "Landing a pagina singola pensata per convertire: proposta di valore, problemi del cliente, confronto con un sito tradizionale, esempi di landing per cliniche, testimonianze e contatti, con modulo che arriva via email, WhatsApp sempre visibile e una barra di invito all'azione che compare con lo scroll.",
+    },
+    flow: [
+      { es: "Visitante (web / móvil)", en: "Visitor (web / mobile)", it: "Visitatore (web / mobile)" },
+      "React + TypeScript (Vite)",
+      "Vercel · gamaagostinelli.cl",
+      { es: "EmailJS → email · WhatsApp", en: "EmailJS → email · WhatsApp", it: "EmailJS → email · WhatsApp" },
+    ],
+    highlights: [
+      {
+        es: "En producción con dominio propio (gamaagostinelli.cl), desplegada en Vercel.",
+        en: "Live on its own domain (gamaagostinelli.cl), deployed on Vercel.",
+        it: "In produzione su dominio proprio (gamaagostinelli.cl), con rilascio su Vercel.",
+      },
+      {
+        es: "Estructura orientada a conversión: llamada a la acción en la portada, barra fija que aparece al hacer scroll, botón flotante de WhatsApp y formulario de contacto.",
+        en: "Conversion-focused structure: call to action in the hero, a sticky bar that appears on scroll, a floating WhatsApp button and a contact form.",
+        it: "Struttura orientata alla conversione: invito all'azione in apertura, barra fissa che compare con lo scroll, pulsante WhatsApp flottante e modulo di contatto.",
+      },
+      {
+        es: "Formulario de contacto sin backend propio gracias a EmailJS, con avisos de éxito o error.",
+        en: "Contact form with no backend of its own thanks to EmailJS, with success and error notices.",
+        it: "Modulo di contatto senza backend proprio grazie a EmailJS, con avvisi di successo o errore.",
+      },
+      {
+        es: "Tema claro/oscuro y cuatro colores de marca intercambiables con variables CSS, guardados en el navegador.",
+        en: "Light/dark theme and four switchable brand colors built on CSS variables, saved in the browser.",
+        it: "Tema chiaro/scuro e quattro colori del brand intercambiabili tramite variabili CSS, salvati nel browser.",
+      },
+      {
+        es: "SEO y redes: meta descripción, URL canónica y Open Graph / Twitter Cards para que el enlace se vea bien al compartirlo por WhatsApp o LinkedIn.",
+        en: "SEO and social: meta description, canonical URL and Open Graph / Twitter Cards so the link looks right when shared on WhatsApp or LinkedIn.",
+        it: "SEO e social: meta description, URL canonico e Open Graph / Twitter Card perché il link si veda bene quando viene condiviso su WhatsApp o LinkedIn.",
+      },
+    ],
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Framer Motion", "EmailJS", "Vercel", "Lovable"],
+    metrics: [],
+    links: { live: "https://gamaagostinelli.cl/", repo: "https://github.com/maugos1813/GamaAgostinelli" },
+    screensNote: {
+      es: "Capturas de la web en producción.",
+      en: "Screenshots of the live website.",
+      it: "Schermate del sito in produzione.",
+    },
+    images: [
+      { src: asset("/capturas/gamaagostinelli/desk-inicio.jpg"), kind: "desktop", caption: { es: "Portada con la propuesta de valor y la llamada a la acción", en: "Hero with the value proposition and call to action", it: "Apertura con proposta di valore e invito all'azione" } },
+      { src: asset("/capturas/gamaagostinelli/mob-inicio.jpg"), kind: "mobile", caption: { es: "La misma portada en el móvil", en: "The same hero on mobile", it: "La stessa apertura da smartphone" } },
+      { src: asset("/capturas/gamaagostinelli/desk-portfolio.jpg"), kind: "desktop", caption: { es: "Ejemplos de landings para clínicas, con enlace a cada demo", en: "Sample landings for clinics, each linking to its demo", it: "Esempi di landing per cliniche, con link a ogni demo" } },
+      { src: asset("/capturas/gamaagostinelli/desk-comparativa.jpg"), kind: "desktop", caption: { es: "Comparativa entre una web tradicional y una landing optimizada", en: "Comparison between a traditional website and an optimized landing", it: "Confronto tra un sito tradizionale e una landing ottimizzata" } },
+      { src: asset("/capturas/gamaagostinelli/desk-contacto.jpg"), kind: "desktop", caption: { es: "Contacto: formulario por email, WhatsApp y datos de contacto", en: "Contact: email form, WhatsApp and contact details", it: "Contatti: modulo via email, WhatsApp e recapiti" } },
+    ],
+  },
 ];
 
 export const sideProjects = [
-  {
-    title: "GamaAgostinelli",
-    description: {
-      es: "Web de mi servicio de creación de landing pages para clínicas y negocios: calculadora de ROI, comparativa, precios, portfolio, FAQ, formulario de contacto con EmailJS, WhatsApp y tema claro/oscuro con varios colores.",
-      en: "Website for my landing page service for clinics and small businesses: ROI calculator, comparison, pricing, portfolio, FAQ, contact form with EmailJS, WhatsApp and light/dark theme with several color schemes.",
-      it: "Sito del mio servizio di creazione di landing page per cliniche e attività: calcolatore del ROI, confronto, prezzi, portfolio, FAQ, modulo di contatto con EmailJS, WhatsApp e tema chiaro/scuro con più colori.",
-    },
-    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Framer Motion", "EmailJS", "Vercel"],
-    image: asset("/gamaagostinelli.jpg"),
-    demoLink: "https://gamaagostinelli.cl/",
-    repoLink: "https://github.com/maugos1813/GamaAgostinelli",
-  },
   {
     title: "User Management API",
     description: {

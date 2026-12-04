@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
-import { FiArrowLeft, FiArrowRight } from "react-icons/fi";
+import { FiArrowLeft, FiArrowRight, FiExternalLink, FiGithub } from "react-icons/fi";
 import { Layout } from "../Components/Layout/Layout";
 import { ArchitectureFlow } from "../Components/UI/ArchitectureFlow";
 import { Chip } from "../Components/UI/Section";
@@ -63,6 +63,21 @@ export default function ProjectDetail() {
         </h1>
         <p className="mt-4 text-xl text-neutral-600 dark:text-neutral-300">{tr(project.tagline)}</p>
 
+        {project.links && (
+          <div className="mt-6 flex flex-wrap gap-3 text-sm font-medium">
+            {project.links.live && (
+              <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full bg-neutral-900 text-white dark:bg-white dark:text-neutral-900 px-4 py-2 hover:opacity-90">
+                <FiExternalLink aria-hidden /> {t("case.live")}
+              </a>
+            )}
+            {project.links.repo && (
+              <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full border border-neutral-300 dark:border-neutral-700 px-4 py-2 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-900">
+                <FiGithub aria-hidden /> {t("case.code")}
+              </a>
+            )}
+          </div>
+        )}
+
         <Block title={t("case.role")}>
           <p className="text-neutral-700 dark:text-neutral-300 leading-relaxed">{tr(project.role)}</p>
         </Block>
@@ -77,7 +92,7 @@ export default function ProjectDetail() {
 
         {project.images.length > 0 && (
           <Block title={t("case.screens")}>
-            <p className="-mt-2 mb-8 text-sm text-neutral-500 dark:text-neutral-400">{t("case.demoData")}</p>
+            <p className="-mt-2 mb-8 text-sm text-neutral-500 dark:text-neutral-400">{project.screensNote ? tr(project.screensNote) : t("case.demoData")}</p>
             <Gallery images={project.images} name={projectName} />
           </Block>
         )}

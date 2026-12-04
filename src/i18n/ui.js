@@ -8,7 +8,7 @@ export const ui = {
 
     "hero.pitch":
       "Construyo sistemas de gestión, apps móviles y plataformas de rastreo GPS que empresas de transporte usan todos los días. Desde el diseño de la base de datos hasta la app en el móvil del chofer.",
-    "hero.proof.1": "3 sistemas en producción",
+    "hero.proof.1": "4 proyectos en producción",
     "hero.proof.2": "Web + Android/iOS",
     "hero.proof.3": "GPS en tiempo real",
     "hero.proof.4": "Clientes reales",
@@ -19,7 +19,7 @@ export const ui = {
 
     "cases.title": "Proyectos en producción",
     "cases.subtitle":
-      "Software que hoy usan empresas reales. El código es privado por acuerdo con los clientes; aquí explico qué problema resuelve y cómo está construido.",
+      "Software que hoy está en uso real. El código de los sistemas de clientes es privado por acuerdo con ellos; aquí explico qué problema resuelve cada proyecto y cómo está construido.",
     "cases.more": "Ver caso completo",
 
     "case.back": "Volver a proyectos",
@@ -33,6 +33,8 @@ export const ui = {
     "case.notFound": "Proyecto no encontrado.",
     "case.next": "Siguiente proyecto",
     "case.screens": "Capturas",
+    "case.live": "Ver web en vivo",
+    "case.code": "Ver código",
     "case.demoData": "Capturas de la app real con datos y marca de ejemplo: no se muestra ningún dato ni nombre de clientes.",
 
     "stack.title": "Stack tecnológico",
@@ -68,7 +70,7 @@ export const ui = {
 
     "hero.pitch":
       "I build management systems, mobile apps and GPS tracking platforms that transport companies use every day. From database design to the app on the driver's phone.",
-    "hero.proof.1": "3 systems in production",
+    "hero.proof.1": "4 projects in production",
     "hero.proof.2": "Web + Android/iOS",
     "hero.proof.3": "Real-time GPS",
     "hero.proof.4": "Real clients",
@@ -79,7 +81,7 @@ export const ui = {
 
     "cases.title": "Projects in production",
     "cases.subtitle":
-      "Software that real companies use today. The code is private by agreement with the clients; here I explain the problem it solves and how it is built.",
+      "Software in real use today. The code of client systems is private by agreement with them; here I explain the problem each project solves and how it is built.",
     "cases.more": "Read the case study",
 
     "case.back": "Back to projects",
@@ -93,6 +95,8 @@ export const ui = {
     "case.notFound": "Project not found.",
     "case.next": "Next project",
     "case.screens": "Screenshots",
+    "case.live": "Visit live site",
+    "case.code": "View code",
     "case.demoData": "Screenshots of the real app with sample data and branding: no client data or names are shown.",
 
     "stack.title": "Tech stack",
@@ -128,7 +132,7 @@ export const ui = {
 
     "hero.pitch":
       "Sviluppo gestionali, app mobile e piattaforme di tracciamento GPS che le aziende di trasporto usano ogni giorno. Dalla progettazione del database fino all'app sul telefono dell'autista.",
-    "hero.proof.1": "3 sistemi in produzione",
+    "hero.proof.1": "4 progetti in produzione",
     "hero.proof.2": "Web + Android/iOS",
     "hero.proof.3": "GPS in tempo reale",
     "hero.proof.4": "Clienti reali",
@@ -139,7 +143,7 @@ export const ui = {
 
     "cases.title": "Progetti in produzione",
     "cases.subtitle":
-      "Software che oggi usano aziende reali. Il codice è privato per accordo con i clienti; qui spiego quale problema risolve e come è costruito.",
+      "Software oggi in uso reale. Il codice dei sistemi dei clienti è privato per accordo con loro; qui spiego quale problema risolve ogni progetto e come è costruito.",
     "cases.more": "Leggi il caso completo",
 
     "case.back": "Torna ai progetti",
@@ -153,6 +157,8 @@ export const ui = {
     "case.notFound": "Progetto non trovato.",
     "case.next": "Progetto successivo",
     "case.screens": "Schermate",
+    "case.live": "Visita il sito",
+    "case.code": "Vedi il codice",
     "case.demoData": "Schermate dell'app reale con dati e marchio di esempio: non compare nessun dato né nome dei clienti.",
 
     "stack.title": "Stack tecnologico",
